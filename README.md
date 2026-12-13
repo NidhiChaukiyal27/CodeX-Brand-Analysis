@@ -2,12 +2,17 @@
 # CodeX Brand Analysis – F&B Market Intelligence Project
 
 ## Dashboard Preview
-
+<img width="1117" height="656" alt="Screenshot 2026-12-13 185321" src="https://github.com/user-attachments/assets/f6c2c940-7ee8-48cd-beb4-6ae1ea5c0235" />
 ---
 <img width="1228" height="686" alt="image" src="https://github.com/user-attachments/assets/822fa3ed-5e75-4a6e-97fe-d6a92f0c104c" />
 ---
 <img width="1226" height="691" alt="image" src="https://github.com/user-attachments/assets/99165192-1538-4558-b0ef-d49ee1103518" />
 ---
+<img width="1143" height="648" alt="Screenshot 2026-12-13 185329" src="https://github.com/user-attachments/assets/d18e0d13-b5be-4e15-b3bf-6c945121ba60" />
+<img width="1132" height="636" alt="Screenshot 2026-12-13 185340" src="https://github.com/user-attachments/assets/8b6ff354-f809-4b56-aeef-cfeee8ce8c16" />
+<img width="1128" height="640" alt="Screenshot 2026-12-13 185350" src="https://github.com/user-attachments/assets/5703b9e7-9723-428b-9025-ab49e97f85da" />
+<img width="1126" height="627" alt="Screenshot 2026-12-13 185400" src="https://github.com/user-attachments/assets/e5ff1797-5ef3-49a9-a603-bfdd437aebd1" />
+
 This project involved building a comprehensive data-driven market intelligence dashboard for **CodeX**, a functional beverage brand, using insights from **10,000+ consumer survey responses**. The goal was to uncover key behavioral patterns, preferences, and competitive benchmarks to inform product development, marketing strategy, and market positioning.
 
 The final dashboard was built using **Power BI**, and the data preprocessing was handled using **Python** and **SQL**, enabling structured analysis across various user segments and business metrics.
