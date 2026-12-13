@@ -2,7 +2,8 @@
 # CodeX Brand Analysis – F&B Market Intelligence Project
 
 ## Dashboard Preview
-<img width="1117" height="656" alt="Screenshot 2026-12-13 185321" src="https://github.com/user-attachments/assets/f6c2c940-7ee8-48cd-beb4-6ae1ea5c0235" />
+<img width="1143" height="648" alt="Screenshot 2026-12-13 185329" src="https://github.com/user-attachments/assets/9c895dfa-0589-4e88-bd32-63705cb002fd" />
+
 ---
 <img width="1228" height="686" alt="image" src="https://github.com/user-attachments/assets/822fa3ed-5e75-4a6e-97fe-d6a92f0c104c" />
 ---
